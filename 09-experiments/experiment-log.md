@@ -15,10 +15,14 @@ Actions:
 -
 
 Results:
+- Audience seeded:
+- Hand-raiser posts:
+- Hand raisers:
 - Prospects reviewed:
 - DMs sent:
 - Replies:
 - Looms:
+- Video offers:
 - Calls:
 - Offers:
 - Clients:
@@ -42,7 +46,7 @@ Hypothesis: Service businesses with visible attention and weak follow-up will re
 Actions:
 - Review 20 prospects
 - Send 20 DMs
-- Record 5 Loom audits
+- Record 5 Loom audits or video offers
 - Offer 1 to 3 beta sprints
 
 Decision criteria:
