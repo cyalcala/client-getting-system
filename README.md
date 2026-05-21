@@ -8,6 +8,10 @@ Source of truth:
 
 - [MASTER_STRATEGY.md](MASTER_STRATEGY.md)
 
+Continue in a new chat:
+
+- [CONTINUE_CONVERSATION_PROMPT.md](CONTINUE_CONVERSATION_PROMPT.md)
+
 ## Core Offer
 
 Working offer:
