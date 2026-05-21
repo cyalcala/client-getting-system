@@ -1,0 +1,14 @@
+# Local files
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated exports
+*.tmp
+*.bak
